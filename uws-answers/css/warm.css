@@ -1,0 +1,14 @@
+			.backColor		{background-color: #996633}
+			.fieldColor		{background-color: #CC9966}
+			.headline, .title, .menuitem
+						{font-family:"eras, gadget, arial"}
+			.title		{font-size:18px; color:white}
+			.menuitem	{font-size:14px; color: black}
+			.headline	{font-size:14px; color:black}
+			.body		{font-family:"verdana, helvetica, arial"; font-size:10px; color:black}
+			.tiny		{font-family:"Palatino, times"; font-size:1px; color:black}
+
+			A:link 		{text-decoration: none; color: #996633;}
+			A:visited 	{text-decoration: none; color: #996633;}
+			A:active 	{text-decoration: none}
+			A:hover 	{text-decoration: none; color: white;}		

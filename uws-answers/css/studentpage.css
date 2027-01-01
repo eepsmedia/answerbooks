@@ -1,0 +1,50 @@
+			.backColor		{background-color: #6666CC;}
+			.fieldColor		{background-color: #8888DD;}
+			.sideColor		{background-color: #99CCCC;}
+			.headerColor 	{background-color: #333399;}
+			.studentColor   {background-color: #AAAAFF;}
+			.instructColor  {background-color: #333399;}
+.menuitem, .title, .body, .instruct
+						{
+	font-family:Verdana, Eras, Arial, Helvetica, sans-serif;
+}
+			.student    {font-family:courier,monaco,mono-spaced; font-size:12px; color:black; font-weight: normal;}
+			.instruct	{font-size:12px; color: white; font-weight: normal;}
+						
+			.title		{font-size:18px; color:white;	font-weight: bold;}
+			.menuitem	{
+	font-size:14px;
+	color:black;
+	font-weight: bold;
+	line-height: normal;
+}
+			.headline	{font-size:14px; color:white;	font-weight: bold;}
+			.body		{font-size:10px; color:black;	font-weight: normal;}
+			.citation	{font-size:10px; color:black;	font-weight: normal;
+							text-indent: -36px;
+							padding-left: 36px}
+			.tiny		{font-family:Palatino, times; font-size:4px; color:black;}
+
+			A:link 		{text-decoration: none; color: #FFFF66;}
+			A:visited 	{text-decoration: none; color: #FFFF66;}
+			A:active 	{text-decoration: none;}
+			A:hover 	{text-decoration: none; color: #660066;}		
+.liteColor {
+	background-color: #ccccff;
+}
+.priceText {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	color: #990000;
+}
+
+			.headline {
+	font-family:Verdana, Arial, Helvetica, sans-serif;
+	color: #FFFFFF;
+ } 
+.smallMenuItem {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-weight: bold;
+}
