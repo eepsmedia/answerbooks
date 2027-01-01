@@ -1,0 +1,6 @@
+# macOS Finder files
+.DS_Store
+._*
+
+# Leftover partial uploads from FTP
+pureftpd.*
