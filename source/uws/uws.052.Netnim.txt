@@ -1,0 +1,31 @@
+title: NetNim
+page: 52
+
+== note ==
+
+(Nov 2007) Here's a solution from three 8th graders from West Virginia: Brittni, James,
+and Jessica.
+
+== answer ==
+
+We have a strategy for winning at NetNim. You should always go second unless you are
+playing against someone who is really ignorant. There are usually 4 moves to win, so the
+person who goes second usually wins. There are only two situations that allow the first
+person to win:
+
+<ul>
+<li>If the first person goes to 7 and the second person goes to 4, and</li>
+<li>If the first person goes to 8, second 6, first 4, second 2 (instead of You Win)</li>
+</ul>
+
+== note ==
+
+eeps comments:
+
+Yay! The first solution for this problem! This is a really interesting way to describe
+the strategy. It a complete explanation for what to do? That is, can you use it to
+decide what move to make in every situation? It seems as if the strategy tells you what
+not to do! In NetNim, does that matter?
+
+Also, I wonder: if you were playing someone "who is really ignorant," would you really
+make a different move?

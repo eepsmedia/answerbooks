@@ -1,0 +1,93 @@
+# Contents of Get It Together: every problem in the book, grouped the way the book groups them.
+# The build links each problem to any answer file whose "page:" matches.
+# Format: "part: Name" (optional), "section: Name", then one line per problem:
+#   page | title            or   page | title | note shown after the title
+
+book: Get It Together
+heading: Get It Together: Student Solutions
+intro: We'll fill this big table in more, as more of you send in solutions to problems from <em>Get It Together</em>.
+other: United We Solve | ../../uws_stuff/answerbook/AnswerIndex.html
+home: eeps home | ../../../index_2023.html
+
+section: Hundred Chart Hunts
+
+section: Find the Number
+23 | Andrea's Number
+24 | Alexander's Number
+25 | Natalie's Number
+26 | Julian's Number
+27 | Alma's Number
+
+section: Kids With Stuff
+29 | Two Kids With Animals
+30 | Four Kids With Beans
+31 | Four Kids With Figs
+32 | Three Kids With Marbles
+33 | Three Kids With Fruit
+
+section: Number Shapes
+
+section: Build It!
+
+section: Stick Figures
+
+section: Pattern Blocks
+
+section: Polygons
+
+section: Small City Blocks
+
+section: School Math
+77 | Echo Echo Elementary
+78 | King Middle School
+79 | Harthan Homeroom
+80 | Field Trip | (Inigo Montoya Middle School)
+81 | Heddupp High
+
+section: Venn Family
+
+section: Lineup Logic
+
+section: Mysteries
+95 | Mantissa's Memory
+96 | What Went Bad?
+97 | Dorm Disease
+98 | Samantha's Surprise
+99 | Samantha's 2nd Surprise
+
+section: Which Spinner Is It?
+
+section: Draw the Spinner
+107 | Draw the Spinner 1
+108 | Draw the Spinner 2
+109 | Draw the Spinner 3
+110 | Draw the Spinner 4
+111 | Draw the Spinner 5
+
+section: Build It Again
+
+section: Measurements
+121 | Park Perimeter
+122 | The Length of the Class
+123 | Beans 'n' Boxes
+124 | MGB MPG
+125 | Rooda and Stooda
+
+section: Constructions
+
+section: Number Patterns
+
+section: Find the Function
+
+section: Wodjah & Co.
+
+section: Around the World
+
+section: Back to Nature
+
+section: Martian for Beginners
+167 | The Landing
+168 | The Reply
+169 | Necessities
+170 | More Necessities
+171 | sozahap zillener

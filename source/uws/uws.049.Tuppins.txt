@@ -1,0 +1,118 @@
+title: Tuppins
+page: 49
+
+== note ==
+
+(Fall 2007) Here's a solution from Tylar Boskey, Jessica Wright, Cody Urlwin, Brett
+Whitfield, and Trap Yip, from Mrs. Westbrook’s 3rd block class, Northgate High School,
+Newnan, Georgia. But read on, because there's a controversy...
+
+== answer ==
+
+<h4>Scenario 1</h4>
+
+<table>
+<tr><td>XXX<u>XX</u>XXX</td><td>Player 1: takes the middle two blocks</td></tr>
+<tr><td>X<u>XX</u>..<u>XX</u>X</td><td>Player 2: takes either one of the underlined blocks</td></tr>
+<tr><td>X....X<u>X</u>X</td><td>Player 1: takes the block that is in the middle of the group of three.</td></tr>
+<tr><td>X....X.X</td><td>This is what you should be left with if you followed the steps correctly for this scenario.</td></tr>
+</table>
+
+<hr>
+
+<h4>Scenario 2</h4>
+
+<table>
+<tr><td>XXX<u>XX</u>XXX</td><td>Player 1: takes the middle two blocks</td></tr>
+<tr><td>XX<u>X</u>..<u>X</u>XX</td><td>Player 2: takes either one of the underlined blocks</td></tr>
+<tr><td>XX<u>X</u>...XX</td><td>Player 1: takes the block that is on the end of the group of three.</td></tr>
+<tr><td>X<u>X</u>....XX</td><td>Player 2: takes the underlined block.</td></tr>
+<tr><td>X.....<u>XX</u></td><td>Player 1: takes the two blocks on the right. Player 2 is left with only one block, so player 1 wins.</td></tr>
+</table>
+
+This is what you should be left with for this scenario.
+
+<hr>
+
+<h4>SCENARIO 3</h4>
+
+<table>
+<tr><td>XXX<u>XX</u>XXX</td><td>Player 1: takes the middle two blocks</td></tr>
+<tr><td>X<u>X</u>X..X<u>X</u>X</td><td>Player 2: takes either one of the underlined blocks</td></tr>
+<tr><td>X<u>X</u>X..X.X</td><td>Player 1: takes the block that is in the middle of the group of three.</td></tr>
+<tr><td>X..X...X</td><td>Player 2: no matter which block they take, they lose.</td></tr>
+</table>
+
+This is what you should be left with for this scenario.
+
+<hr>
+
+Our theory is that if the first player takes the middle two blocks on the first move
+they will always win. This theory works if the player concentrates and plays the game
+correctly, the purpose of our theory is to leave the other player on his/her turn with
+three separated block four in a row and they are doomed.
+
+Above are some scenarios that support our theory.
+
+== note ==
+
+eeps comments:
+
+Woo-hoo! Another first solution!
+
+It's hard to figure out how to write up a strategy. I think this is a pretty good job!
+Readers, what do you think? They have left some things out. Is that OK? Would it make it
+too long and hard to read to put in every little bit?
+
+For example, at the end of scenario 3, when they say, “no matter which block they take
+they lose,” should they elaborate and explain why Player 2 is doomed?
+
+Next, I wonder if there is any other reliable way to win.
+
+Finally, I challenge the authors (or anybody else) to find the mistake in Scenario 3 :)
+
+== answer ==
+
+<div>We are Brittni, James, and Jessica, 3 eighth graders from West Virginia. </div>
+
+<div> </div>
+
+<div>We found the mistake in Scenario 3: </div>
+
+<div> </div>
+
+<div>
+<table>
+<tr><td>XXX<u>XX</u>XXX</td><td>Player 1: takes the middle two blocks</td></tr>
+<tr><td>X<u>X</u>X..X<u>X</u>X</td><td>Player 2: takes either one of the underlined blocks</td></tr>
+<tr><td>X<u>X</u>X..X.X</td><td>Player 1: takes the block that is in the middle of the group of three.</td></tr>
+<tr><td>X..X...X</td><td><u>Player 2: no matter which block they take they lose</u> (WRONG)</td></tr>
+</table></div>
+
+<div> </div>
+
+<div>If you take the middle block out of 5 that are left, it would leave 4 blocks, not 3. Making this move would make Player 1 lose. </div>
+
+<div>X.X..X.X</div>
+
+<div> </div>
+
+== note ==
+
+To which eeps responds:
+
+Bravo! Thanks!
+
+WAIT! But their whole theory is that Player 1 wins by taking the middle two blocks. Now,
+in Scenario Three, the result is that Player 1 loses.
+
+So if you're player one and take the middle two, I should take the middle one of one set
+of three.
+
+You -- player one -- are left with this:
+
+<tt>X.X..XXX</tt>
+
+If you take the middle one of three right now, you lose, right?<br>
+Does that change the overall result (that is, would you rather be Player 2?)<br>
+OR is there a better move for Player 1?

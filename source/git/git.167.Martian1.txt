@@ -1,0 +1,23 @@
+title: Martian for Beginners (#1)
+page: 167
+new: yes
+
+== note ==
+
+(Early 2010) We got an answer!
+
+== answer ==
+
+(answer kept hidden temporarily!)
+
+== note ==
+
+It came from Kris Meyer's 7th grade class at Phoenix Middle School in Delavan,
+Wisconsin. The thing is, it was only an answer, and didn't tell us how they got it. They
+also solved the next three pages and are working on the last one.
+
+== answer ==
+
+<a href="AnswerIndex.html">back to the Get It Together Answer Book page</a>
+
+last updated May 8, 2010

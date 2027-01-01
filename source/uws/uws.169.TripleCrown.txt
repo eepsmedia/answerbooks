@@ -1,0 +1,44 @@
+title: Triple Crown
+page: 171
+
+== note ==
+
+Here's a solution from a group of 7th graders in Swansea, MA:
+
+== answer ==
+
+<table>
+<tr><th>Name</th><th>Finish Time</th><th>Length</th></tr>
+<tr><td>Kentucky Derby</td><td>01:59.2</td><td>1 1/4= 1.25</td></tr>
+<tr><td>Belmont Stakes</td><td>02:24.0</td><td>1 1/2= 1.5</td></tr>
+<tr><td>Preakness Stakes</td><td>01:54.2</td><td>1 3/16= 1.1875</td></tr>
+</table>
+
+<hr>
+
+<pre>
+Seconds per mile<br>
+1:59.2 ~ 60+59+2/5(.4)= 119.4= 95.52       Kentucky Derby     95.52<br>
+2:24.0 ~ 60+60+24= 144.0= 96               Belmont Stakes     96<br>
+1:54.2 ~ 60+54+2/5(.4)= 114.4= 96.336842   Preakness Stakes   96.33684<br>
+</pre>
+
+<hr>
+
+Question: In which Triple Crown Race did Secretariat run the fastest in 1973?
+
+Answer: Kentucky Derby
+
+By: Ashley, Wendy, Andrew, and Tim<br>
+Grade 7 students<br>
+Joseph Case Junior High Swansea, MA
+
+== note ==
+
+eeps comments:
+
+Hooray! The first solution for this problem!
+
+So, readers, what do you think? Is it clear what calculations these students made? Are
+they correct? Do you agree with their conclusion? Does it make sense that the Derby
+would be the fastest?

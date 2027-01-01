@@ -1,0 +1,87 @@
+title: Whittle County
+page: 98
+
+== note ==
+
+Here's a solution from a group of fifth graders from Los Angeles
+
+== answer ==
+
+Hi Mr. Erickson,
+
+It's Maggie, Robert, and Dana from Los Angeles again. We worked on Whittle County. It
+was hard. We had a hard time picturing how the bus schedules worked together. Then we
+made a table to keep track of our ideas and things went more smoothly.
+
+We decided that the route that would take the least amount of time was probably the
+route that covered the least distance. We also noticed that no matter what we did, there
+was going to be some wasted time when we had to wait in a city longer than we wanted to.
+We noticed that a figure-eight pattern would get us to all the cities and cut out two
+lengths of the map. After some experimenting, we found a route that would get us back to
+Placer by 2 p.m. We think this is the shortest route.
+
+We have attached our table in a Word file.
+
+Thanks for all the math problems. You are keeping us thinking.
+
+Maggie, Dana, and Robert<br>
+5th graders from Los Angeles
+
+== note ==
+
+eeps replies:
+
+Thank you for sending in your solution! Anybody who wants the Word file can write me for
+it. (I'm having trouble decoding it again, but I'll get it right, don't worry!)
+Meanwhile, your reply gives me a chance to point out two things other people ought to
+notice:
+
+<ul>
+<li>It WAS hard to picture everything, so you had to make a table. Good observation. Some of these problems seem to be as much about organizing your information as anything else. That's on purpose, of course!</li>
+<li>You noticed that there was wasted time. A lot of problems have elegant, economical solutions. Others -- like this one -- do not. You're right. You have to sit around and wait. The problem then becomes how to wait the least.</li>
+</ul>
+
+Somewhere I have what was the fastest solution yet (by Julie Bagniefski). I'll see if I
+can find it and compare it with yours.
+
+Tim Erickson
+
+P. S., I think Maggie and Robert are the same people who submitted solutions to <a
+href="uws.036.MystOp1.html">Mystery Op 1</a> and <a href="uws.037.MystOp2.html">Mystery
+Op 2</a>.
+
+== answer ==
+
+We received a PDF of student work from an eighth-grade class in Illinois, in 2018. You
+should check it out.
+
+<a href="Images/WhittleCounty2018.pdf">Open the student pdf</a>
+
+== note ==
+
+eeps replies:
+
+Some of these students got results that are faster than the solution from those fifth
+graders. Some are as early as 1:00. But are they correct? See if you can decide; and see
+how hard that can be!
+
+So, students: look through that PDF.
+
+<ul>
+<li>What parts are understandable and helpful, and what parts are confusing?</li>
+<li>What do you learn doing that?</li>
+<li>What could you do in your solution to make it clear and understandable?</li>
+<li>What would you look for on the page that would convince you that the group really understood the problem?</li>
+</ul>
+
+And teachers: Clearly some of these are terrific and well-organized. Others, not so
+much. "Grading" something like this could become a nightmare! Therefore, this is not a
+task that's suitable for ordinary grading. Look for alternatives. For example, if you
+have students evaluate other groups' writeups--not giving them a high-stakes grade, just
+giving feedback-- it might be illuminating for everybody. Have students decide in
+groups, if you're going to look at a lot of these, what are you going to look for? A
+sequence? Some particular times?
+
+Having to look at a few of these might inspire students to want to make a rubric in
+order to establish some standards. Also: doing a re-write of a confusing or messy
+solution "for turning in" is not a bad thing!

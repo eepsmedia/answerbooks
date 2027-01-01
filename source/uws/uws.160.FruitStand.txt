@@ -1,0 +1,17 @@
+title: Fruit Stand
+page: 160
+
+== note ==
+
+(April 2008) Fifth graders from Los Angeles sent in this solution!
+
+== answer ==
+
+<img src="Images/Fruit-Stand-solution-001.jpg" alt="">
+
+== note ==
+
+eeps comments:
+
+What fun! Can you follow what they did? What are the "zeroes" in the lower left? And the
+equation in the upper left—what does that mean?

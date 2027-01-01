@@ -1,0 +1,151 @@
+title: Spakk'r
+page: 31
+
+== note ==
+
+Some people (especially adults) have trouble with Spakk'r because they feel silly just
+trying to read the clues!
+
+Here is a solution (November 2000) by Cory and Julia from Harrison Middle School in
+Yarmouth, ME; for Mrs.Jagolinzer's Math Think Lab class. This seems to be a pretty
+prolific class; another solution follows...
+
+== answer ==
+
+The first graders on Spakk'r are counting. They have four syllables that represent
+numbers: <b>Ba</b>, <b>To</b>, <b>Ku</b>, and <b>Pa</b>. We figured out that
+<b>Ba</b>=1, <b>To</b>=4, <b>Ku</b>=16, and <b>Pa</b>=64. The clues gave us excerpts of
+Spakk'r's number system. We wrote down the excerpts and found that some of them
+overlapped. One example is: <b>batoto</b>, <b>babatoto</b>, <b>bababatoto</b>,
+<b>tototo</b>, <b>batototo</b>. Another clue was <b>babato</b>, <b>bababato</b>,
+<b>toto</b>, <b>batoto</b>, <b>babatoto</b>.... These clues overlapped on the number
+"<b>babato</b>." The two clues put together have a range from <b>babato</b>, through
+<b>batototo</b>. We continued in this fashion until we had figured out a full range with
+all of the clues included.
+
+From this we reasoned what the syllables meant. We saw: <b>batoto</b>, then
+<b>babatoto</b>. It went up by one <b>ba</b>, so we figured that <b>ba</b> was 1. If
+<b>ba</b> was 1, and the order from one is <b>ba</b>,<b>baba</b>,<b>bababa</b>,<b>to</b>
+this means that this represents 1,2,3 so the next number is 4. So we figured that
+<b>to</b> was 4. You add them like normal numbers. 1+1+1=<b>Ba</b>+<b>Ba</b>+<b>Ba</b>.
+So when you get to 7,<b>bababato</b>, the next number has to be 8. Since you can't use
+the same syllable more than three times in one number, you have to add another syllable
+to the sequence.
+
+<b>Toto</b> is 8. You add one <b>ba</b>, then another <b>ba</b>, then another <b>ba</b>,
+then another <b>to</b> and so on. If you keep this up until you get to
+<b>bababatototo</b> you will find that you get to 15 with only <b>ba</b>'s and
+<b>to</b>'s. Since you can't go any higher, you need a new syllable. This would be
+<b>ku</b>. You can go on and on with the same process until you get to,
+<b>bababatototokukuku</b> which is 63. Then you need another syllable which is
+<b>pa</b>. <b>Pa</b> is 64. The highest number in the Spakk'r number system that you can
+write is <b>bababatototokukukupapapa</b>. This equals 265.
+
+The answers to the questions on the clues are:
+
+"How would you say 1’ in Spakk'r?" <b>ba</b>.
+
+"How would you say 50’ in Spakk'r?" <b>babakuku</b>.
+
+"What does <b>batotoku</b> mean?" 25.
+
+"What does <b>babato</b> mean?" 6.
+
+"How do you count in Spakk'r?" You count in Spakk'r like this: <b>ba</b> is 1, so you go
+<b>ba</b>, then <b>baba</b>, then <b>bababa</b>, etc. But you can only have 3 syllables
+at a time in the certain number, so 4 would have to be <b>to</b>. You use <b>ba</b>’ to
+increase the number by one, <b>to</b>’ to increase the number by 4, <b>ku</b>’ to
+increase the number by 16, and <b>pa</b>’ to increase the number by 64.
+
+== note ==
+
+(November, 2000) Same class of Mainiacs, this time Sarah and Heather:
+
+== answer ==
+
+We started with the clue in which the first graders are counting "<b>babato</b>,
+<b>bababato</b>, <b>toto</b>, <b>batoto</b>, <b>babatoto</b>," We figured that since in
+the beginning you just add a <b>ba</b> to each number in the sequence <b>ba</b> must be
+the equivalent of one. We then noticed that after every three <b>ba</b>s, where there
+would have been four <b>ba</b>s, the first graders then replaced the <b>ba</b>s’ with a
+<b>to</b>. This concluded that <b>to</b>’ must be equal to four. We had finished with
+all but the question on that clue so we went to another clue to figure out what
+<b>ku</b> was. The next clue that we picked was the one where the first grader were
+counting "<b>bababatototo</b>, <b>ku</b>, <b>baku</b>, <b>babaku</b>, <b>bababaku</b>,
+<b>toku</b>," We observed that after <b>bababatototo</b>’ came <b>ku</b>. Since
+<b>bababatototo</b> was equal to fifteen we decided that <b>ku</b> was equal to sixteen.
+With this information we were able to figure out that <b>pa</b> would be the equivalent
+of one plus three bas, three tos, and three kus’ because in the clues they only use a
+number three times, so <b>pa</b>’ is 64.
+
+The questions and answers that were asked on the Spakk'r clues:
+
+Q= How do you count in Spakk'r?
+
+A= The numbers that are represented in the counting are square roots of four. ex.
+<b>batotokupa</b> = 89, <b>ba</b> = 1(4 to the 0), <b>to</b> = 4(4 to the 1), <b>ku</b>
+= 16(4 to the 2), and <b>pa</b> = 64(4 to the 3).
+
+Q= How would you say 1 in Spakk'r?
+
+A= <b>ba</b>
+
+Q= What does <b>babato</b> mean?
+
+A= 6
+
+Q= What does <b>batotoku</b> mean?
+
+A= 25
+
+Q= How would you say 50 in Spakk'r?
+
+A= <b>babakukuku</b>
+
+== note ==
+
+Well! What a couple of thorough explanations! I hope, readers, that you take the time to
+go through the whole thing and not just look for the answers. There are even (very
+small) mistakes in them -- see if you can find them!
+
+and now, just as I was finishing putting this on the wen, I get email from Emily,
+Elizabeth, and Sarah in the same class, with another solution for Spakk'r. I hope you
+understand if I don't put yours up right here (it's every bit as wonderful, and at least
+one of the mistakes is not there!).
+
+Those prolific eighth-graders at Monroe City Middle School in Monroe City, MO sent me
+this:
+
+== answer ==
+
+Megan, Ashley, Matthew, Joslynn, and Jennifer, from Monroe City, Missouri have figured
+out the SPAKK'R problem. They say it wasn't as hard as GEAP,but was easier than
+ZNORLIAN.
+
+The answers are:
+
+What is one? <b>ba</b>
+
+What does <b>babato</b> mean? 6
+
+How would you say 50 in SPAKK'R? <b>babakukuku</b>
+
+What does <b>batotoku</b> mean? 25
+
+<b>ba</b>=1<br>
+<b>to</b>=four <b>ba's</b>=4<br>
+<b>ku</b>=four <b>to's</b>=16<br>
+<b>pa</b>=four <b>ku's</b>=64
+
+teacher: Mrs. Barbara Carson, Monroe City Middle School
+
+== note ==
+
+eeps comments: thank you for your solutions! Again, I don't guarantee that solutions are
+correct just because I post them :) But this looks pretty compelling.
+
+In general, I'd love to get solutions with your reasoning attached. It can be tedious to
+write it all out, but even if you told us just a part of it, people who were confused
+might be able to follow in your footsteps!
+
+What would be the next number you would need a new syllable for?

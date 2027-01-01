@@ -1,0 +1,182 @@
+# Contents of United We Solve: every problem in the book, grouped the way the book groups them.
+# The build links each problem to any answer file whose "page:" matches.
+# Format: "part: Name" (optional), "section: Name", then one line per problem:
+#   page | title            or   page | title | note shown after the title
+
+book: United We Solve
+heading: United We Solve: Student Solutions
+intro: We'll fill this big table in more, as more of you send in solutions to problems from <em>United We Solve</em>.
+other: Get It Together | ../../git_stuff/answerbook/AnswerIndex.html
+home: eeps home | ../../../index_2023.html
+
+part: Patterns
+
+section: Alien Number Systems
+25 | Ned and Kristin
+29 | Znorlian
+30 | GEAP
+31 | Spakk'r
+32 | Lorith
+33 | Diphland
+34 | Roman Code
+
+section: Mystery Operations
+36 | Mystery Op 1
+37 | Mystery Op 2
+38 | Mystery Op 3
+39 | Mystery Op 4
+40 | Mystery Op 5
+
+section: Fractal Automata
+42 | Sierpinski's Bricks
+44 | Brackets
+
+section: NIM games
+48 | Nim Two Three
+49 | Tuppins
+50 | Grundy's Game
+51 | Two Dice 21
+52 | NetNim
+
+section: Can You Relate?
+56 | Irena's Gold
+57 | Golden Arches
+58 | States and Kids
+59 | NY & LA
+60 | A & P Graph
+
+section: Growth
+62 | Broken Copier
+63 | Blue Balls Bounce
+64 | Red Balls Bounce
+65 | Found Their Marbles
+66 | Mad Scientist
+
+part: Open
+
+section: Calculator Equations
+69 | Get Seventeen
+70 | Get Ten
+71 | Get Five
+72 | Get One
+
+section: Take It Apart
+74 | Aslan's Fleas
+75 | Chelsea and Aslan
+76 | Purple Milk
+77 | Balloons
+78 | Globos
+
+section: Allocating Scarce Resources
+81 | Planning a Play
+82 | Carpool
+83 | Career Day
+84 | Moon Base
+
+section: Many Faces
+86 | Kids' Heights
+87 | Round Robin
+88 | East and West
+
+section: Not Enough Info!
+90 | Lemonade
+91 | Overnight Hike
+92 | CD-ROM
+93 | A Hairy Problem
+
+section: Networks
+95 | Floating City
+96 | The Dozen Eggs
+97 | Snake Lake
+98 | Whittle County
+
+part: Spatial
+
+section: Arrange the Blocks
+102 | Point of View 1
+103 | Point of View 2
+104 | Point of View 3
+105 | Point of View 4
+106 | Eternal Flame
+107 | Arrange Six
+108 | Lost Labels
+109 | Views 1
+110 | Views 2
+111 | Colored Stairs
+112 | Edgy
+
+section: Maps
+114 | Central America
+116 | Eastern Europe
+118 | Central Asia
+120 | West Africa
+
+section: Polygons
+123 | Polygon 1
+124 | Polygon 2
+125 | Polygon 3
+126 | Polygon 4
+127 | Polygon 5
+
+section: Pyramid Schemes
+130 | Weird Juice Box
+131 | Weird Juice Box*
+132 | Third of a Cube
+133 | Third of a Cube*
+134 | Octahedron
+135 | Make a Cone
+
+section: Directions
+138 | Jake & Emily
+139 | Amityville Area
+140 | Hawaii Flight 1
+141 | Hawaii Flight 2
+142 | Urak's Treasure
+
+section: Round and Round
+144 | Wayne's Wheel
+145 | Lillian's Island
+146 | Track and Field
+147 | Strapping Ladd
+148 | Double Ferris
+
+part: Proportion
+
+section: It All Adds Up
+151 | Four A
+152 | Favorite Pets
+153 | Favorite Plants
+154 | Autumn Leaves
+155 | Sandwiches 8
+156 | Sandwiches 7
+157 | Spikeys & Blesboks
+
+section: Per
+159 | Price of a Slice
+160 | Fruit Stand
+161 | Juice Shopping
+162 | Giant Basketball
+
+section: Mixtures
+164 | Juice for 50
+165 | Haunted Purple
+166 | Juice Mixup 1
+167 | Juice Mixup 2
+
+section: Rates
+169 | Dog Years
+170 | Fester & the Nunz
+171 | Triple Crown
+172 | Skyhawk 9792H
+
+section: Product Chains
+174 | Food Chain
+175 | Food Chain 2
+176 | Basketballs
+177 | Rats and Mice
+
+section: Inaccessible Distances
+179 | Distant Train
+180 | Poisonacid River
+181 | Old Needledropper
+182 | The Plaque
