@@ -6,8 +6,8 @@
 book: Get It Together
 heading: Get It Together: Student Solutions
 intro: We'll fill this big table in more, as more of you send in solutions to problems from <em>Get It Together</em>.
-other: United We Solve | ../../uws_stuff/answerbook/AnswerIndex.html
-home: eeps home | ../../../index_2023.html
+other: United We Solve | https://www.eeps.com/products/uws_stuff/answerbook/AnswerIndex.html
+home: eeps home | https://eeps.com
 
 section: Hundred Chart Hunts
 

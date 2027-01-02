@@ -30,7 +30,7 @@ included, since the web server cares). Anything that needs a look is listed at
 the end. `python3 build.py --check` runs only the check.
 
 Page names never change (`uws.090.Lemonade.html` and so on), so old links keep
-working. Links that climb out of the book's folder, like `../../../index_2023.html`,
+working. Links that climb out of the book's folder, like `../../../pdfs/RatsAndMice_Zornes.pdf`,
 point at the rest of the eeps site and are not checked.
 
 ## Adding an answer
