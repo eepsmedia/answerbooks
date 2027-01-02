@@ -7,7 +7,7 @@
 book: United We Solve
 heading: United We Solve: Student Solutions
 intro: We'll fill this big table in more, as more of you send in solutions to problems from <em>United We Solve</em>.
-other: Get It Together | ../../git_stuff/answerbook/AnswerIndex.html
+other: Get It Together | https://www.eeps.com/products/git_stuff/answerbook/AnswerIndex.html
 home: eeps home | ../../../index_2023.html
 empty-pages: yes
 
