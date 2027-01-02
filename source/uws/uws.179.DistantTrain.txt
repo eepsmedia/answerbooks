@@ -1,0 +1,23 @@
+title: Distant Train
+page: 179
+
+== note ==
+
+(March 2006)<br>
+Here's a solution from eighth-graders in Michele Baun's class at T.H. Rogers School in
+Houston, TX.
+
+While this was added to our site in 2006, they actually did the work in 2002 and only
+now did we finally connect up with their file.
+
+== answer ==
+
+Here is the file they sent; actual student work! Two pages; keep scrolling...
+
+<img src="Images/distantTrainOrig.gif" width="800" height="600" alt=""><br>
+<img src="Images/DistantTrainPage2.gif" alt="">
+
+== note ==
+
+Do you think they got it right? Do these pages convince you that the students understood
+the problem?

@@ -1,0 +1,30 @@
+title: Views 1
+page: 109
+
+== note ==
+
+Here's a solution from a group of eighth graders at Monroe City Middle School in Monroe
+City, MO:
+
+== answer ==
+
+This is the solution we eighth graders came to. This problem put the group in great
+chaos. It has been the most difficult one for us so far.
+
+<pre>
+ 
+bottom layer- xxx       middle layer- oxx       top layer- oox    
+              oxx                     ooo                  ooo
+ 
+ 
+(x=blocks, o=spaces)
+ </pre>
+
+Sincerely, Erica, Allie, and Kimberly
+
+== note ==
+
+eeps replies:
+
+What an interesting way to send in a three-D solution via e-mail! Why do you suppose
+this was so difficult for you??

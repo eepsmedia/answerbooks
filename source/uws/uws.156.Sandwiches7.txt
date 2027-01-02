@@ -1,0 +1,75 @@
+title: Sandwiches 7
+page: 156
+
+== note ==
+
+Here's a solution sent in by Kathleen Sill, who appears to be from Wisconsin:
+
+== answer ==
+
+(March 2010)
+
+Hi, I'm hoping this is the right place to send answers for United We Solve<br>
+<br>
+There are 384 students in the 7th grade. Here is how this was solved<br>
+<br>
+Bought Lunches = 5/8 of the students<br>
+<br>
+Bought Lunches (with sandwiches) 40%<br>
+5/8 * 40% = 2/8 or 1/4 of the students<br>
+<br>
+Bought Lunches (no sandwiches) = 60%<br>
+5/8 * 60% = 3/8<br>
+<br>
+3/8 + 2/8 = 5/8 of the students that bought lunch<br>
+<br>
+Brought Lunch from home 3/8 of the students bring lunch<br>
+<br>
+2/3 of the students that bring lunch had a sandwich<br>
+2/3 * 3/8 = 6/24 = 1/4<br>
+<br>
+Lunch from home (no sandwich)<br>
+<br>
+1/3 * 3/8 = 3/24 = 1/8<br>
+<br>
+1/4 + 1/8 = 3/8 of the students<br>
+<br>
+Bought Lunch with sandwich plus brought sandwich from home<br>
+<br>
+1/4 (bought) + 1/4 (home) = 192<br>
+1/2 of the students = 192<br>
+multiply both sides by 2<br>
+students = 384<br>
+<br>
+1/4 of the students bought sandwiches (1/4 * 384) = 96 students<br>
+3/8 bought lunch no sandwich (384 * 3/8) = 144 students<br>
+1/4 of the students brought sandwiches (1/4 * 384) = 96 students<br>
+1/8 of the students brought lunch no sandwich (1/8 * 384) = 48 students<br>
+<br>
+Twice as many seventh graders bought sandwiches in the cafeteria as brought lunches
+without sandwiches from home.<br>
+<br>
+B = bought sandwiches<br>
+H = no sandwich from home<br>
+B = 2H<br>
+96 = 2 * 48 (48 is the number that brought lunch with no sandwich)
+
+== note ==
+
+eeps comments:
+
+Hooray! The first solution for this problem! So everyone, look at this and see, first,
+if you think it's right. Then think about how thoroughly explained it is. THEN think
+about how hard it is to describe solutions to problems like these even when you explain
+everything.
+
+So what would make this easier to understand? I think there are two things (and no, I
+don't expect anyone to do all these things, I'm just using this hard work as an
+example):
+
+One: make it clear which things are the answers
+
+Two: maybe make a table or diagram to show results and even some of the logic
+
+Finally, see how much she uses multiplication of fractions or percentages. If it's not
+obvious to you why this is important, you should hurry to figure it out!

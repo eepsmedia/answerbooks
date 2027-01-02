@@ -1,0 +1,57 @@
+title: Fester and the Nunz
+page: 170
+
+== note ==
+
+Here's a solution from a group of 7th graders in Swansea, MA:
+
+== answer ==
+
+<table>
+<tr><th>Months</th><th>Lengths: Francesca’s</th><th>Lengths: Nuncio’s</th></tr>
+<tr><td>Nov. 1st</td><td>0 mm</td><td>16 mm</td></tr>
+<tr><td>Dec.</td><td>12 mm</td><td>0 mm</td></tr>
+<tr><td>Jan.</td><td>24 mm</td><td>6 mm</td></tr>
+<tr><td>Feb.</td><td>36 mm</td><td>22 mm</td></tr>
+<tr><td>March</td><td>48 mm</td><td>38 mm</td></tr>
+<tr><td>April</td><td>60 mm</td><td>54 mm</td></tr>
+<tr><td>May</td><td>72 mm</td><td>70 mm</td></tr>
+<tr><td>June</td><td>84 mm</td><td>86 mm</td></tr>
+<tr><td>July</td><td>96 mm</td><td>102 mm</td></tr>
+</table>
+
+We started on November 1st because Fran cut her hair on Halloween. So instead of
+starting on Halloween we had to start on November 1st because Halloween is too late in
+the month.<br>
+In the chart for Fran’s column we counted by 12’s because her hair grows 12mm per
+month.<br>
+In that chart for Nun’s column we counted by 16’s because his hair grew 16mm per month.
+
+When will Fran’s hair be the same length as Nuncio’s?<br>
+May<br>
+It is May because if we keep on going on Nuncio’s hair will always be more than Fester’s
+hair.
+
+How long will his hair be when it’s the same length as Fran’s?<br>
+When Nuncio and Francesca’s hair is the same length, it will be about 78 mm.
+
+In the middle of May Francesca’s hair will grow 6mm because 6 is half of 12 and Nuncio’s
+hair will grow 8mm because 8 is half of 16. If you add 72+6=78 and 70+8=78 so that’s
+when their hair will be the same length.
+
+By: Parker, Bobby, Katie, Chelsea, Rachel, Alison, Tim, and Kolbe<br>
+Grade 7 students<br>
+Joseph Case Junior High<br>
+Swansea, MA
+
+(January 2010)
+
+== note ==
+
+eeps comments:
+
+Hooray! The first solution for this problem! I especially like the table. Now...is it
+right? What do you think?
+
+Me, I think there's something a little odd near the beginning. Let me ask, how do you
+know Nunz's hair is 16 mm in November? :)

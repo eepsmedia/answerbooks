@@ -1,0 +1,40 @@
+title: Lost Labels
+page: 108
+
+== note ==
+
+Maty Heflin sent this; we're not sure where she's from...
+
+== answer ==
+
+<pre>
+Top-        B | B
+            B | Y
+ 
+Bottom-     G | R
+            R | B
+ 
+Left side-  B | B
+            G | R
+ 
+Right Side- Y | B
+            B | R
+ 
+Front-      B | Y
+            R | B
+ 
+Back-       B | B
+            R | G</pre>
+
+== note ==
+
+This is a nice way to represent the solution. I was going to comment that she didn't
+tell us how she got her answer, but then I couldn't figure out how <b>I</b> would
+explain it.
+
+I'd love it if someone would come up with a really good way of writing about the
+solution either to (a) convince me that it was right or (b) explain how you checked or
+(c) explain how you got it or (d) discuss multiple solutions...
+
+Send your solutions to {{email: the eeps answer people}}! You can even send another
+solution to this same problem if you'd like!

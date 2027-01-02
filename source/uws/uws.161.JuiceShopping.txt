@@ -1,0 +1,71 @@
+title: Juice Shopping
+page: 161
+
+== note ==
+
+(May 2014) here is a solution from some seventh-graders in Oregon:
+
+== answer ==
+
+We are a seventh grade class from Timber Ridge School in Albany, Oregon.
+
+In the house there are 6 people, who drink 8 cups a week. Then one Sunday, there are 3
+extra people, who drink 1 cup each.
+
+First we multiplied 6 x 8 which is 48, then we added 3, which is 51 cups total.
+
+Based on a 300 ml serving size,they drink 15,300 ml per week. 15,300 ml is about 11
+liters. For two weeks, they need about 22 cans of orange juice.
+
+== note ==
+
+eeps comments:
+
+Notice how different this is from the Swansea solution, below. Not only are the answers
+different, but the <em>solutions</em> are as well: they took a different approach. Which
+do you prefer?
+
+What account for the differences? Or are they close enough (22 cans vs. 18) that it's
+just due to assumptions they make? What assumptions?
+
+(One problem is a mistake in wording that looks like a mistake in the math. But it
+isn't. The writer used a wrong word, and didn't fully explain what he or she was doing,
+so a reader can get confused. This helps show how important it is to write clearly when
+presenting your work!)
+
+Here's a solution from a group of 7th graders in Swansea, MA:
+
+== answer ==
+
+Question. How many cans of orange juice can last them two weeks?
+
+<table>
+<tr><th>DAY OF<br>THE WEEK</th><th>AMOUNT (mL)<br>PER PERSON</th><th>NUMBER<br>OF PEOPLE</th><th>PER<br>DAY</th></tr>
+<tr><td>SUNDAY</td><td>250</td><td>9</td><td>2250</td></tr>
+<tr><td>MONDAY</td><td>250</td><td>6</td><td>1500</td></tr>
+<tr><td>TUESDAY</td><td>250</td><td>6</td><td>1500</td></tr>
+<tr><td>WEDNESDAY</td><td>250</td><td>6</td><td>1500</td></tr>
+<tr><td>THURSDAY</td><td>250</td><td>6</td><td>1500</td></tr>
+<tr><td>FRIDAY</td><td>250</td><td>6</td><td>1500</td></tr>
+<tr><td>SATURDAY</td><td>500</td><td>6</td><td>3000</td></tr>
+</table>
+
+The Trans family needs to buy 12,750 ml of frozen orange juice to last them one week.
+
+The Trans family needs to buy 25,500 ml of frozen orange juice to last them two weeks.
+
+Since each can makes 1420 mL of juice, we divided 25,500 by 1420 to find out how many
+cans: 17.957746
+
+But since you can't buy a fraction of a can, we rounded to 18 cans.
+
+By: Justin &amp; Donald Grade 7 students Joseph Case Junior High Swansea, MA
+
+== note ==
+
+eeps comments:
+
+Hooray! The first solution for this problem!
+
+So, readers, what do you think? That's a <i>huge</i> number of milliliters. Can that be
+correct? Did the students make the right calculations?

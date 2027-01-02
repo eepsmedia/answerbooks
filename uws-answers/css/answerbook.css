@@ -1,0 +1,178 @@
+/* answerbook.css: one stylesheet for both answer books.
+   Edit templates/answerbook.css; build.py copies it into each book's css folder. */
+
+:root {
+  --indigo: #2f2a86;      /* the old site's #333399, a touch deeper */
+  --indigo-2: #4740b8;
+  --violet: #6666ff;      /* the old page background */
+  --lavender: #e9eaff;
+  --paper: #fbfbff;
+  --ink: #1c1b33;
+  --muted: #5d5b7a;
+  --gold: #ffe066;        /* the old yellow links, on dark */
+  --line: #cfd0f4;
+  --mono: "Courier Prime", ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  --sans: system-ui, -apple-system, "Segoe UI", Verdana, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+  color: var(--ink);
+  background-color: var(--lavender);
+  /* a faint nod to the old three-pixel stripe */
+  background-image: repeating-linear-gradient(0deg, transparent 0 3px, rgba(102, 102, 255, .05) 3px 4px);
+}
+
+.wrap { max-width: 50rem; margin: 0 auto; padding: 0 1rem; }
+body.index .wrap { max-width: 72rem; }
+
+a { color: var(--indigo-2); text-underline-offset: .15em; }
+a:hover { color: #7a1f7a; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: .5rem; background: var(--gold); color: var(--ink); padding: .4rem .8rem; z-index: 2; }
+
+/* ---------- band across the top ---------- */
+.masthead {
+  background: var(--indigo);
+  background-image: linear-gradient(135deg, var(--indigo) 0%, #3d36a8 60%, var(--violet) 140%);
+  color: #fff;
+  padding: 1rem 0;
+  border-bottom: 4px solid var(--gold);
+}
+.masthead h1 { margin: .2rem 0; font-size: clamp(1.5rem, 4vw, 2.1rem); letter-spacing: .01em; }
+.masthead .book { color: #fff; text-decoration: none; font-weight: 700; font-size: 1.15rem; }
+.masthead .book span { font-weight: 400; opacity: .8; }
+.masthead .book:hover { color: var(--gold); }
+
+main { padding: 1.5rem 1rem 1rem; }
+
+/* ---------- an answer page ---------- */
+.kicker { margin: 0; color: var(--muted); font-size: .9rem; text-transform: uppercase; letter-spacing: .08em; }
+main > h1 { margin: .1rem 0 1.2rem; font-size: clamp(1.7rem, 5vw, 2.4rem); line-height: 1.15; color: var(--indigo); }
+
+section.note, section.answer { border-radius: 12px; padding: .9rem 1.2rem; margin: 0 0 1rem; }
+section > :first-child { margin-top: 0; }
+section > :last-child { margin-bottom: 0; }
+
+/* Tim's words: white on indigo, as in the old "instruct" rows */
+section.note {
+  background: var(--indigo);
+  color: #fff;
+}
+section.note a { color: var(--gold); }
+section.note a:hover { color: #fff; }
+
+/* the students' words: typewriter on paper, as in the old "student" rows */
+section.answer {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--violet);
+  font-family: var(--mono);
+  font-size: .98rem;
+  box-shadow: 0 1px 0 rgba(47, 42, 134, .08);
+}
+
+pre {
+  font-family: var(--mono);
+  font-size: .92rem;
+  line-height: 1.35;
+  overflow-x: auto;
+  background: rgba(102, 102, 255, .07);
+  padding: .6rem .8rem;
+  border-radius: 6px;
+}
+section.note pre { background: rgba(255, 255, 255, .1); }
+
+img { max-width: 100%; height: auto; vertical-align: middle; }
+.center { text-align: center; }
+
+.scroll { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; }
+td, th { padding: .2rem .5rem; vertical-align: top; }
+table.bordered td, table.bordered th { border: 1px solid var(--line); }
+section.note table.bordered td, section.note table.bordered th { border-color: rgba(255, 255, 255, .35); }
+td.center, th.center { text-align: center; }
+td.right, th.right { text-align: right; }
+
+hr { border: 0; border-top: 1px dashed var(--line); margin: 1.2rem 0; }
+
+.step {
+  display: flex; justify-content: space-between; gap: 1rem;
+  margin: 2rem 0 0; padding-top: 1rem; border-top: 1px solid var(--line);
+  font-size: .95rem;
+}
+.step a { text-decoration: none; }
+.step a:hover { text-decoration: underline; }
+.step a[rel="next"] { text-align: right; margin-left: auto; }
+.pn { color: var(--muted); }
+
+footer { padding: 1rem 1rem 2.5rem; color: var(--muted); font-size: .9rem; }
+footer .links a { margin-right: 1.2rem; white-space: nowrap; }
+
+/* ---------- the index ---------- */
+.intro { max-width: 46rem; }
+.intro .cross a { margin-right: 1rem; font-weight: 600; }
+
+h2.part {
+  margin: 2rem 0 .6rem;
+  font-size: 1rem; text-transform: uppercase; letter-spacing: .2em;
+  color: var(--indigo);
+  display: flex; align-items: center; gap: .8rem;
+}
+h2.part::after { content: ""; flex: 1; height: 2px; background: var(--line); }
+
+.sections {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: .9rem;
+}
+.chapter {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.chapter h3 {
+  margin: 0; padding: .5rem .9rem;
+  background: var(--indigo); color: #fff;
+  font-size: 1rem;
+}
+.chapter ul { list-style: none; margin: 0; padding: .4rem .9rem .7rem; }
+.chapter li { padding: .12rem 0; color: var(--muted); }
+.chapter li.answered { color: var(--ink); font-weight: 600; }
+.chapter .empty { margin: 0; padding: .6rem .9rem; color: var(--muted); font-style: italic; font-size: .92rem; }
+.pg {
+  display: inline-block; min-width: 2.2em; text-align: right; margin-right: .5em;
+  font-variant-numeric: tabular-nums; font-weight: 400; color: var(--muted); font-size: .9em;
+}
+.more { font-size: .85em; }
+.aside { font-weight: 400; color: var(--muted); font-size: .9em; }
+.new {
+  display: inline-block; margin-left: .3em; padding: 0 .4em;
+  border-radius: 999px; background: var(--gold); color: var(--ink);
+  font-size: .72em; font-weight: 700; text-transform: uppercase; letter-spacing: .05em;
+  vertical-align: .1em;
+}
+
+@media print {
+  body { background: #fff; }
+  .masthead { background: #fff; color: #000; border-bottom: 2px solid #000; }
+  .masthead .book, .masthead h1 { color: #000; }
+  section.note { background: #fff; color: #000; border: 2px solid #000; }
+  section.note a { color: #000; }
+  .step, .skip { display: none; }
+}
+
+/* cells that sat side by side on the old pages */
+.cols { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin: 1rem 0; }
+.cols > div { flex: 1 1 16rem; min-width: 0; }
+.cols > div > :first-child { margin-top: 0; }
