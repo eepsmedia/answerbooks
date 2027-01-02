@@ -92,6 +92,13 @@ many as you like, in any order. A few more things that work:
 - Put pictures in the book's `Images/` folder and refer to them as
   `Images/name.jpg`.
 
+Every problem in `contents.txt` that has no answer gets its own page inviting
+readers to send one (the book's `contents.txt` turns this on with
+`empty-pages: yes`; the wording is in `templates/no-answer.html`). When you add
+the first answer to a problem, give the file the same name as that page (for
+`uws-answers/uws.044.Brackets.html`, use `source/uws/uws.044.Brackets.txt`) so
+the link stays the same. The build replaces the invitation with the answer.
+
 If a problem isn't in `contents.txt` yet, add a line for it in the right
 section (`page | title`). The build warns you about any answer whose page isn't
 listed.

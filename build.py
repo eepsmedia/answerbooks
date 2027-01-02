@@ -259,7 +259,35 @@ def render_answer(book, ans, prev_ans, next_ans):
     )
 
 
-def render_index(book, answers):
+EMPTY_MARK = '<meta name="generator" content="answerbooks: no answer yet">'
+
+
+def empty_page_name(prefix, page, title):
+    """'A & P Graph' on page 60 -> uws.060.APGraph.html"""
+    words = re.findall(r'[A-Za-z0-9]+', strip_tags(title).replace("’", '').replace("'", ''))
+    slug = ''.join(w[:1].upper() + w[1:] for w in words) or 'Problem'
+    return f'{prefix}.{page:03d}.{slug}.html'
+
+
+def render_empty(book, page, title):
+    body = template('no-answer.html').safe_substitute(email=EMAIL)
+    text = template('answer.html').safe_substitute(
+        title=esc(title),
+        plain_title=html.escape(strip_tags(title)),
+        book=html.escape(book['book']),
+        page=page,
+        content=body.strip(),
+        prev='<span></span>',
+        next='<span></span>',
+        nav=nav_links(book),
+        email=EMAIL,
+    )
+    text = re.sub(r'\s*<nav class="step".*?</nav>', '', text, flags=re.S)
+    return text.replace('<head>', '<head>\n  ' + EMPTY_MARK, 1)
+
+
+def render_index(book, answers, empty=None):
+    empty = empty or {}
     by_page = {}
     for a in answers:
         by_page.setdefault(a['page'], []).append(a)
@@ -290,6 +318,9 @@ def render_index(book, answers):
                         out.append(f'    <li class="answered"><span class="pg">{page}</span> '
                                    f'<a href="{html.escape(first["output"])}">{esc(title)}</a>'
                                    f'{extras}{new}{note_html}</li>')
+                    elif page in empty:
+                        out.append(f'    <li><span class="pg">{page}</span> '
+                                   f'<a class="open" href="{html.escape(empty[page])}">{esc(title)}</a>{note_html}</li>')
                     else:
                         out.append(f'    <li><span class="pg">{page}</span> '
                                    f'<span class="title">{esc(title)}</span>{note_html}</li>')
@@ -333,15 +364,40 @@ def build():
         for name in set(outputs):
             if outputs.count(name) > 1:
                 warn(f'{src}: two answers would both be written to {name}')
+        written = set(outputs)
         for i, a in enumerate(answers):
             prev_ans = answers[i - 1] if i > 0 else None
             next_ans = answers[i + 1] if i + 1 < len(answers) else None
             write_page(os.path.join(out_dir, a['output']), render_answer(book, a, prev_ans, next_ans))
-        write_page(os.path.join(out_dir, 'AnswerIndex.html'), render_index(book, answers))
+        # a page for every problem nobody has answered yet, if contents.txt asks for them
+        empty = {}
+        if book.get('empty-pages', '').lower() in ('yes', 'y', 'true'):
+            answered = {a['page'] for a in answers}
+            for _, sections in book['parts']:
+                for _, entries in sections:
+                    for page, title, _note in entries:
+                        if page in answered or page in empty:
+                            continue
+                        name = empty_page_name(prefix, page, title)
+                        if name in written:
+                            warn(f'{src}: the page for unanswered p.{page} would overwrite {name}')
+                            continue
+                        empty[page] = name
+                        written.add(name)
+                        write_page(os.path.join(out_dir, name), render_empty(book, page, title))
+        # remove pages for problems that now have an answer (or left contents.txt)
+        for name in os.listdir(out_dir):
+            if name.endswith('.html') and name not in written and name != 'AnswerIndex.html':
+                path = os.path.join(out_dir, name)
+                with open(path, encoding='ascii', errors='replace') as f:
+                    if EMPTY_MARK in f.read(400):
+                        os.remove(path)
+        write_page(os.path.join(out_dir, 'AnswerIndex.html'), render_index(book, answers, empty))
         os.makedirs(os.path.join(out_dir, 'css'), exist_ok=True)
         shutil.copyfile(os.path.join(TEMPLATES, 'answerbook.css'),
                         os.path.join(out_dir, 'css', 'answerbook.css'))
-        print(f'{dst}: {len(answers)} answer pages and AnswerIndex.html')
+        extra = f', {len(empty)} pages for unanswered problems' if empty else ''
+        print(f'{dst}: {len(answers)} answer pages{extra} and AnswerIndex.html')
 
 
 # ---------------------------------------------------------------- checking
