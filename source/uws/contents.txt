@@ -1,5 +1,6 @@
 # Contents of United We Solve: every problem in the book, grouped the way the book groups them.
 # The build links each problem to any answer file whose "page:" matches.
+# With "empty-pages: yes", every problem nobody has answered gets a page inviting an answer.
 # Format: "part: Name" (optional), "section: Name", then one line per problem:
 #   page | title            or   page | title | note shown after the title
 
@@ -8,11 +9,16 @@ heading: United We Solve: Student Solutions
 intro: We'll fill this big table in more, as more of you send in solutions to problems from <em>United We Solve</em>.
 other: Get It Together | ../../git_stuff/answerbook/AnswerIndex.html
 home: eeps home | ../../../index_2023.html
+empty-pages: yes
+
+section: From the Front of the Book
+11 | Red Square
+23 | Arcos Dorados
+25 | Ned and Kristin
 
 part: Patterns
 
 section: Alien Number Systems
-25 | Ned and Kristin
 29 | Znorlian
 30 | GEAP
 31 | Spakk'r
@@ -28,10 +34,10 @@ section: Mystery Operations
 40 | Mystery Op 5
 
 section: Fractal Automata
-42 | Sierpinski's Bricks
+42 | Sierpinski Bricks
 44 | Brackets
 
-section: NIM games
+section: Nim Games
 48 | Nim Two Three
 49 | Tuppins
 50 | Grundy's Game
@@ -158,7 +164,7 @@ section: Per
 162 | Giant Basketball
 
 section: Mixtures
-164 | Juice for 50
+164 | Juice for Fifty
 165 | Haunted Purple
 166 | Juice Mixup 1
 167 | Juice Mixup 2

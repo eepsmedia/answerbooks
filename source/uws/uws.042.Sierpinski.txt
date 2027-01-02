@@ -1,4 +1,4 @@
-title: Sierpinski's Bricks
+title: Sierpinski Bricks
 page: 42
 
 == note ==

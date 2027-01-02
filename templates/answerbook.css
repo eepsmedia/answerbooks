@@ -176,3 +176,15 @@ h2.part::after { content: ""; flex: 1; height: 2px; background: var(--line); }
 .cols { display: flex; flex-wrap: wrap; gap: 1rem; align-items: flex-start; margin: 1rem 0; }
 .cols > div { flex: 1 1 16rem; min-width: 0; }
 .cols > div > :first-child { margin-top: 0; }
+
+/* a problem nobody has answered yet */
+section.invite {
+  border-radius: 12px; padding: 1.4rem 1.4rem 1.2rem; margin: 0 0 1rem;
+  background: var(--paper);
+  border: 2px dashed var(--violet);
+  text-align: center;
+}
+section.invite .big { font-size: 1.35rem; font-weight: 700; color: var(--indigo); line-height: 1.3; margin-top: 0; }
+section.invite > :last-child { margin-bottom: 0; }
+.chapter li a.open { color: var(--muted); font-weight: 400; text-decoration-style: dotted; }
+.chapter li a.open:hover { color: var(--indigo-2); }
